@@ -92,5 +92,5 @@ Görüntülerdeki okul, öğretmen ve idareci adları uydurmadır.
 
 ## İletişim ve lisans
 
-- Görüş, öneri ve destek: `e-posta adresi buraya`
-- Lisans: `lisans bilgisi buraya`
+- Görüş, öneri ve destek: `nevzatkoparan@hotmail.com`
+- Lisans: `Copyright (c) 2026 Nevzat Koparan. Tüm hakları saklıdır.`
